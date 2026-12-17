@@ -14,7 +14,7 @@
     ['Reações', [['IdleApplaud2', 'Bater palmas'], ['IdleApplaud4', 'Aplaudir'], ['IdleApplaud5', 'Aplauso alto'], ['IdleLaugh', 'Rir'], ['IdleSurrender', 'Render-se'], ['IdleCowerEnter', 'Medo'], ['IdleWipeBrow', 'Enxugar o suor'], ['IdleWounded_02', 'Ferido']]],
     ['Posturas', [['IdleLayDown', 'Deitar'], ['IdleWarmHandsStanding', 'Aquecer mãos'], ['IdleWarmHandsCrouched', 'Aquecer sentado'], ['IdleGrave_01', 'Orar'], ['IdlePray', 'Venerar'], ['IdleSitCrossLeggedEnter', 'Sentar no chão'], ['IdleKneelingEnter', 'Ajoelhar'], ['IdleWounded_03', 'Relaxar sentado']]],
     ['Diálogo', [['IdleGrave_02', 'Postura formal'], ['IdleHandsBehindBack', 'Mãos para trás'], ['IdleExamine', 'Examinar'], ['IdleStudy', 'Estudar'], ['IdleDialogueHandOnChinGesture', 'Refletir'], ['IdlePointFar_01', 'Apontar']]],
-    ['Atividades', [['IdleDrink', 'Beber'], ['IdleEatingStandingStart', 'Comer'], ['IdleLooseSweepingStart', 'Varrer'], ['IdleHoe', 'Usar enxada'], ['IdleRitualStart', 'Ritual'], ['IdleNoteRead', 'Ler bilhete'], ['IdleBook_PageTurn', 'Ler livro']]],
+    ['Atividades', [['IdleDrink', 'Beber'], ['IdleEatingStandingStart', 'Comer'], ['IdleLooseSweepingStart', 'Varrer'], ['IdleHoe', 'Usar enxada'], ['IdleRitualStart', 'Ritual'], ['IdleNoteRead', 'Ler bilhete'], ['IdleBook_PageTurn', 'Ler livro'], ['OffsetCarryMQ201DrinkTray', 'Carregar caixa']]],
     ['Diversão', [['IdleCiceroDance1', 'Dança I'], ['IdleCiceroDance2', 'Dança II'], ['IdleCiceroDance3', 'Dança III'], ['IdleDrumStart', 'Tocar tambor'], ['IdleFluteStart', 'Tocar flauta'], ['IdleLuteStart', 'Tocar alaúde'], ['IdleBlowHornImperial', 'Trompa imperial'], ['IdleBlowHornStormcloak', 'Trompa nórdica']]]
   ];
   // O desenho de 'Cruzar braços' era o primeiro do Diálogo.

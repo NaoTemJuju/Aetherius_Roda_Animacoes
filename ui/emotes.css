@@ -1,10 +1,10 @@
 /* Roda de gestos (tecla K). Estilo de NaoTemJuju/Aetherius_Roda_Animacoes ui/emotes.css
    (GPL-3.0-or-later), com as regras presas a #aetherius-emotes para não mexer no shell. */
-#aetherius-emotes{--emote-ink:#ece9e1;--emote-green:#8ec5a3;--emote-gold:#c4b374;--emote-blue:#83b6cd;position:fixed;inset:0;z-index:40;display:grid;place-items:center;color:var(--emote-ink);font-family:'Segoe UI',sans-serif;opacity:0;pointer-events:none;transition:opacity .18s}
+#aetherius-emotes{--emote-ink:#ece9e1;--emote-green:#e6e6e6;--emote-gold:#c4b374;--emote-blue:#83b6cd;position:fixed;inset:0;z-index:40;display:grid;place-items:center;color:var(--emote-ink);font-family:'Segoe UI',sans-serif;opacity:0;pointer-events:none;transition:opacity .18s}
 #aetherius-emotes.is-open{opacity:1;pointer-events:auto}
 #aetherius-emotes *{box-sizing:border-box}
 #aetherius-emotes button{font:inherit;cursor:pointer}
-#aetherius-emotes button:focus-visible{outline:2px solid var(--emote-gold);outline-offset:5px}
+#aetherius-emotes button:focus-visible{outline:none;color:var(--emote-green);filter:drop-shadow(0 0 4px var(--emote-gold))}
 #aetherius-emotes .emote-wheel{position:relative;width:min(88vh,96vw,860px);height:min(88vh,96vw,860px);filter:drop-shadow(0 3px 5px rgba(0,0,0,.75))}
 #aetherius-emotes .emote-orbit{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--emote-ink);stroke-width:1.2;opacity:.32;pointer-events:none}
 #aetherius-emotes .emote-orbit .gold{stroke:var(--emote-gold)}

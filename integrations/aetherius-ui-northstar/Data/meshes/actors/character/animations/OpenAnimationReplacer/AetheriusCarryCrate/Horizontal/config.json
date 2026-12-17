@@ -1,0 +1,20 @@
+{
+  "name": "Carregar caixa horizontal (duas maos)",
+  "priority": 2147482650,
+  "replaceOnLoop": true,
+  "interruptible": true,
+  "conditions": [
+    {
+      "condition": "CompareValues",
+      "requiredVersion": "1.0.0.0",
+      "Value A": {
+        "actorValue": 70,
+        "actorValueType": "Value"
+      },
+      "Comparison": "==",
+      "Value B": {
+        "value": 1
+      }
+    }
+  ]
+}

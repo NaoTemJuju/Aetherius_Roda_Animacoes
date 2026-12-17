@@ -1,0 +1,5 @@
+{
+  "name": "Aetherius - Carregar Caixa",
+  "author": "Aetherius",
+  "description": "Alterna entre carregar caixa no ombro (base) e carregar horizontal com as duas maos (Variable03 == 1)."
+}

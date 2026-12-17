@@ -1,7 +1,7 @@
 #pragma once
 #include <array>
 #include <string_view>
-inline constexpr std::array<std::string_view,45> kEmotes = {
+inline constexpr std::array<std::string_view,46> kEmotes = {
   "IdleWave",
   "IdleCivilWarCheer",
   "IdleSalute",
@@ -39,6 +39,7 @@ inline constexpr std::array<std::string_view,45> kEmotes = {
   "IdleRitualStart",
   "IdleNoteRead",
   "IdleBook_PageTurn",
+  "OffsetCarryMQ201DrinkTray",
   "IdleCiceroDance1",
   "IdleCiceroDance2",
   "IdleCiceroDance3",

@@ -30,9 +30,10 @@ horn:'M9 46Q29 45 39 32L44 11 49 12 48 36Q43 53 12 55Z M9 43 10 57 5 58 3 44Z M4
 flame:'M30 59Q11 57 15 39Q20 28 18 16Q32 25 30 5Q47 19 42 31Q55 25 52 43Q49 59 30 59Z M30 51Q24 44 30 37Q36 44 36 48Q36 55 30 51',
 dance:'M28 6Q38 4 40 13Q40 21 30 22Q23 18 24 11Z M27 26 17 34 8 26 M39 26 48 35 57 27 M29 26 27 42 40 44 39 28 M28 43 20 55 10 58 M40 44 48 53 56 58',
 scroll:'M16 12Q9 4 9 14L11 51Q12 60 22 57L47 55Q54 58 56 53L53 16Q53 6 45 8L16 12Z M16 12 45 10 M17 24 44 22 M19 31 43 29 M20 38 37 36 M13 52 48 48 M49 49Q44 52 47 55',
-sparkle:'M32 5 35 25 56 31 36 35 32 58 28 36 7 32 27 27Z M11 11 16 18 M49 49 55 56'
+sparkle:'M32 5 35 25 56 31 36 35 32 58 28 36 7 32 27 27Z M11 11 16 18 M49 49 55 56',
+crate:'M9 21 32 10 55 21 55 49 32 59 9 49Z M9 21 32 31 55 21 M32 31 32 59 M14 27 27 33 27 52 14 46Z M15 28 26 51 M26 33 15 45 M37 33 50 27 50 46 37 52Z M38 33 49 45 M49 28 38 51'
 };
-artByGroup=[['hand','fist','salute','bow','point','eye','door'],['clap','clap','clap','laugh','hand','bow','salute','heart'],['lie','flame','sit','pray','pray','sit','kneel','sit'],['arms','salute','arms','eye','book','point','point'],['cup','cup','broom','hoe','sparkle','scroll','book'],['dance','dance','dance','drum','music','lute','horn','horn']];
+artByGroup=[['hand','fist','salute','bow','point','eye','door'],['clap','clap','clap','laugh','hand','bow','salute','heart'],['lie','flame','sit','pray','pray','sit','kneel','sit'],['arms','salute','arms','eye','book','point','point'],['cup','cup','broom','hoe','sparkle','scroll','book','crate'],['dance','dance','dance','drum','music','lute','horn','horn']];
 categoryArt=['hand','heart','kneel','eye','broom','lute'];
 function sketch(name,index=0){const d=drawings[name]||drawings.hand;const accent=index%3===0?'accent':index%3===1?'spark':'accent cool';return '<svg class="sketch" viewBox="0 0 64 68" aria-hidden="true"><path d="'+d+'"/><path class="echo" transform="translate(.8,-.7)" d="'+d+'"/><path class="'+accent+'" d="M5 16 2 11 M9 10 9 5 M54 51 60 53 M52 58 56 62"/></svg>';}
   return Object.freeze({ artByGroup: artByGroup, categoryArt: categoryArt, sketch: sketch });

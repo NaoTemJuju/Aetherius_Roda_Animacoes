@@ -58,7 +58,7 @@ O perfil de teste não deve carregar o cliente multiplayer antigo. Verifique tam
 
 A página usa a origem exclusiva `mod://emotes-sp/index.html`. A função vinculada `emotesSPMessage` transporta JSON com ações `ready`, `play` (com `id`), `stop`, `close` e `ui-error`. O código copia dados recebidos do CEF e agenda alterações no jogo pela task interface do SKSE. Só aceita IDs do catálogo, aplica intervalo entre gestos e bloqueia contextos inadequados.
 
-**Multiplayer ainda não implementado:** não há sincronização, autorização de servidor nem execução em jogadores remotos. Na adaptação, separar a seleção visual da execução, validar catálogo e contexto no servidor e transmitir eventos aos clientes pelo transporte real do Aetherius. `Play`/`Start` são os pontos atuais de execução local; não constituem um adaptador MP pronto.
+**Multiplayer ainda não implementado no plugin `EmotesSP.dll`:** para a integração oficial no cliente multiplayer do Aetherius (`AetheriusUI_Northstar` / `aetherius-client`), incluindo o gesto **Carregar caixa** (2 variantes aleatórias + caminhada livre + OAR + sync multiplayer), veja o guia incremental completo em [`integrations/aetherius-ui-northstar/ATUALIZACAO-E-MIGRACAO-DEV.md`](integrations/aetherius-ui-northstar/ATUALIZACAO-E-MIGRACAO-DEV.md).
 
 ## Validação e limitações
 
